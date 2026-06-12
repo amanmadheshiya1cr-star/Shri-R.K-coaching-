@@ -1,0 +1,6 @@
+{
+  "name": "Shri R.K. Coaching Centre",
+  "description": "Trusted coaching institute in Dahisar East since 2019 offering classes from Junior KG to 10th and 11th-12th Arts & Commerce.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
